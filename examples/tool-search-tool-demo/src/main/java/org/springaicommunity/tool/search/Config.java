@@ -15,9 +15,9 @@
 */
 package org.springaicommunity.tool.search;
 
-import org.springaicommunity.tool.search.ToolSearcher;
-import org.springaicommunity.tool.searcher.LuceneToolSearcher;
-import org.springaicommunity.tool.searcher.RegexToolSearcher;
+//import org.springaicommunity.tool.search.ToolSearcher;
+//import org.springaicommunity.tool.searcher.LuceneToolSearcher;
+//import org.springaicommunity.tool.searcher.RegexToolSearcher;
 import org.springaicommunity.tool.searcher.VectorToolSearcher;
 
 import org.springframework.ai.embedding.EmbeddingModel;
@@ -43,13 +43,13 @@ public class Config {
 	}
 
 	// @Bean
-	ToolSearcher luceneToolSearcher() {
-		return new LuceneToolSearcher(0.4f);
-	}
+//	ToolSearcher luceneToolSearcher() {
+//		return new LuceneToolSearcher(0.4f);
+//	}
 
 	// @Bean
-	ToolSearcher regexToolSearcher() {
-		return new RegexToolSearcher();
-	}
+//	ToolSearcher regexToolSearcher() {
+//		return new RegexToolSearcher();
+//	}
 
 }
